@@ -1,2 +1,2 @@
-www.fitnesstown rohit.com
+www.fitnesstownrohit.com
 
